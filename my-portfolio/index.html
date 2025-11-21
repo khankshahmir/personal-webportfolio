@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - James Adams</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">Adams</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="menu-btn">☰</div>
+    </header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+    <!-- LEFT -->
+    <div class="hero-left">
+        
+        <p class="im">I'm</p>
+
+        <h1 class="name">James Adams</h1>
+
+        <p class="bio">
+            A frestancer who provides services for digital
+            programming and design content needs, for all
+            businesses with more than 10 years of experience
+        </p>
+    </div>
+
+    <!-- CENTER IMAGE -->
+    <div class="hero-center">
+        <div class="hero-circle"></div>
+        <img src="img/profile.png" class="hero-img">
+    </div>
+
+    <!-- RIGHT (SERVICES + ICONS) -->
+    <div class="hero-right">
+        <h3 class="services-title">Services</h3>
+        <p class="services-text">Let's build quality products in programming 
+            and design with my services.</p>
+
+        <a href="#portfolio" class="showmore">Show more →</a>
+
+        <div class="social">
+            <a href="#"><img src="img/facebook.png" class="icon"></a>
+            <a href="#"><img src="img/twitter.png" class="icon"></a>
+            <a href="#"><img src="img/instagram.png" class="icon"></a>
+        </div>
+    </div>
+
+</section>
+
+<!-- BRANDS (Center under profile) -->
+<div class="brands">
+    <div class="brand"><img src="img/meta.png"></div>
+    <div class="brand"><img src="img/google.png"></div>
+    <div class="brand"><img src="img/linkedin.png"></div>
+    <div class="brand"><img src="img/slack.png"></div>
+</div>
+    <!-- PROJECTS SECTION -->
+    <section id="portfolio" class="services-section">
+        <h2>What Can I Do For Your Needs</h2>
+        <p class="desc">Entrust your work to experts — I deliver quality with 10+ years of experience.</p>
+
+        <div class="stats">
+            <div><h3>250+</h3><p>Projects Completed</p></div>
+            <div><h3>100+</h3><p>Community Network</p></div>
+            <div><h3>30+</h3><p>Remote Contracts</p></div>
+            <div><h3>10+</h3><p>Years Experience</p></div>
+        </div>
+
+        <!-- PROJECT LINKS -->
+        <a href="uiux.html" class="project-card">
+            <img src="img/uiux.png">
+            <div>
+                <h3>UI/UX Design</h3>
+                <p>117 Projects</p>
+            </div>
+        </a>
+
+        <a href="frontend.html" class="project-card">
+           <img src="img/images.jfif" alt="">
+
+            <div>
+                <h3>Front End Development</h3>
+                <p>84 Projects</p>
+            </div>
+        </a>
+
+        <a href="mobile.html" class="project-card">
+            <img src="img/mobile.png">
+            <div>
+                <h3>Mobile App Development</h3>
+                <p>32 Projects</p>
+            </div>
+        </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>I'm James Adams, a passionate developer specializing in UI/UX design, frontend development, and mobile apps.</p>
+    </section>
+
+    <!-- CONTACT SECTION  -->
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+
+    <form class="contact-form" action="#sent" method="get">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <!-- SUCCESS MESSAGE BOX -->
+    <div id="sent" class="success-box">
+        <p>Message Sent Successfully!</p>
+    </div>
+</section>
+</body>
+</html>
